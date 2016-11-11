@@ -6,7 +6,7 @@
 # Files
 
 * **Application settings**: `src/main/resources/config/application-dev.yml`
-* **Localization** strings: `src/main/webapp/i18n/en/global.json`
+* **Localization strings**: `src/main/webapp/i18n/en/global.json`
 
 # Documentation
 
