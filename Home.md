@@ -10,3 +10,4 @@
 # Documentation
 
 * [https://learnxinyminutes.com/docs/angularjs/](https://learnxinyminutes.com/docs/angularjs/)
+* [https://codefitter2.blogspot.com.br/2016/09/how-to-add-new-menu-and-static-page-in.html](https://codefitter2.blogspot.com.br/2016/09/how-to-add-new-menu-and-static-page-in.html)
